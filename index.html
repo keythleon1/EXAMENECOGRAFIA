@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosonografía Abdominal, Ocular, Cardíaca, Pediátrica y Pulmonar - Especialización en Ecosonografía Diagnóstica</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Generador Directo de Archivos PDF Offline -->
+    <script src="html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <!-- Encabezado Institucional Permanente -->
+    <header class="academic-header">
+        <div class="institution-tag">Especialización en Ecosonografía Diagnóstica</div>
+        <h1 class="exam-title" id="displayExamTitle">Ecosonografía Abdominal, Ocular, Cardíaca, Pediátrica y Pulmonar</h1>
+        <div class="docente-tag">Docente: Dra. Jhalnie D´Elias</div>
+        <div class="header-divider"></div>
+    </header>
+
+    <!-- PASO 1: Formulario de Registro e Ingreso de Clave -->
+    <section id="stepRegister" class="step-section active">
+        <div class="formal-box">
+            <h3>Instrucciones para el Residente</h3>
+            <p class="section-intro">
+                Bienvenido al módulo digital de evaluación. Para presentar el examen, complete obligatoriamente sus datos personales e introduzca la clave de acceso institucional autorizada.
+            </p>
+            <ul>
+                <li>La clave de acceso principal es de <strong>uso único y personal</strong> (permite <strong>una sola oportunidad</strong>).</li>
+                <li>El examen consta de <strong>30 preguntas de selección simple</strong> distribuidas en 6 bloques temáticos (Abdominal, Ocular, Cardíaca, Transfontanelar, Cadera Pediátrica y Pulmonar/Diafragmática).</li>
+                <li><strong>ESCALA DE CALIFICACIÓN (DEL 1 AL 10):</strong> La calificación final se evalúa en escala de <strong>1 a 10 puntos</strong>. Cada respuesta correcta pondera <strong>1/3 de punto (&approx; 0.33 puntos)</strong> (30 preguntas / 3 = 10 puntos máximos). La nota mínima de aprobación es de <strong>6.0 / 10 puntos</strong> (18 aciertos).</li>
+                <li><strong>CRONÓMETRO Y TIEMPO DIVIDIDO:</strong> Dispone de un tiempo global improrrogable de <strong>45 minutos</strong>. Dicho tiempo está distribuido equitativamente a razón de <strong>1 minuto y 30 segundos (90 segundos) por cada pregunta</strong>. Al agotarse el tiempo de la pregunta, el sistema registrará su respuesta y avanzará automáticamente a la siguiente.</li>
+                <li><strong>MEDIDA DE SEGURIDAD ESTRICTA:</strong> Una vez iniciada la evaluación, queda prohibido salir de la pantalla completa, cambiar de pestaña, minimizar el navegador, recargar o abrir cualquier otra aplicación. La detección de salida causará la <strong>descalificación automática inmediata (Calificación: 01 / 10)</strong> y únicamente podrá volver a ingresar con una nueva clave autorizada por la docente.</li>
+            </ul>
+        </div>
+
+        <form id="registrationForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="studentNombre">Nombre <span class="required">*</span></label>
+                    <input type="text" id="studentNombre" class="form-control" placeholder="Ej. Carlos" required autocomplete="given-name">
+                </div>
+                <div class="form-group">
+                    <label for="studentApellido">Apellido <span class="required">*</span></label>
+                    <input type="text" id="studentApellido" class="form-control" placeholder="Ej. Mendoza" required autocomplete="family-name">
+                </div>
+                <div class="form-group">
+                    <label for="studentCedula">Cédula de Identidad <span class="required">*</span></label>
+                    <input type="text" id="studentCedula" class="form-control" placeholder="Ej. V-19.876.543" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentEmail">Correo Electrónico <span class="required">*</span></label>
+                    <input type="email" id="studentEmail" class="form-control" placeholder="Ej. residente@hospital.com" required autocomplete="email">
+                </div>
+                <div class="form-group full-width">
+                    <label for="accessKeyInput">Clave de Acceso Único <span class="required">*</span></label>
+                    <input type="text" id="accessKeyInput" class="form-control" placeholder="Introduzca la clave suministrada por la coordinación docente" required autocomplete="off" style="text-transform: uppercase; font-weight: bold; letter-spacing: 2px;">
+                    <span class="form-hint">Clave oficial requerida para desbloquear el examen. Válida una sola vez.</span>
+                </div>
+            </div>
+
+            <div id="registerNoticeBox" class="notice-box" style="display: none;"></div>
+            <div id="registerErrorBox" class="error-box" style="display: none;"></div>
+
+            <div class="btn-container">
+                <button type="submit" class="btn btn-large">Validar Datos e Ir a las Condiciones</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- PASO 2: Advertencia de Seguridad y Confirmación de Protocolo -->
+    <section id="stepSecurityWarning" class="step-section">
+        <div class="formal-box" style="border-width: 2px;">
+            <h3 style="text-align: center;">PROTOCOLO DE SEGURIDAD E INTEGRIDAD ACADÉMICA</h3>
+            <p class="section-intro" style="font-weight: bold; text-align: center; margin-top: 10px;">
+                ATENCIÓN AL MÉDICO RESIDENTE: LEA CUIDADOSAMENTE ANTES DE EMPEZAR
+            </p>
+            <ul>
+                <li><strong>CONTROL DE CRONÓMETROS:</strong> El examen tiene una duración total de <strong>45:00 minutos</strong>. Cada pregunta cuenta con un contador individual de <strong>01:30 minutos (90 segundos)</strong> con avance programado.</li>
+                <li><strong>PROHIBICIÓN TOTAL DE SALIDA:</strong> Queda terminantemente prohibido salir de la pantalla completa, cambiar de pestaña, pulsar <code>Alt+Tab</code> o <code>Esc</code>, minimizar el navegador o intentar abrir cualquier otra aplicación (WhatsApp, navegadores, apuntes o calculadoras externas).</li>
+                <li><strong>SANCIÓN AUTOMÁTICA:</strong> Ante cualquier intento de abandono de la pantalla o apertura de otra aplicación, el examen finalizará al instante, registrando al residente como <strong>"DESCALIFICADO POR INFRACCIÓN DE SEGURIDAD"</strong> con nota de <strong>01 / 10 puntos</strong>. La única forma de volver a presentar el examen será mediante una nueva clave otorgada por la docente.</li>
+                <li><strong>DISPOSITIVO:</strong> Asegúrese de contar con una conexión estable y de cerrar previamente notificaciones y programas secundarios.</li>
+            </ul>
+        </div>
+
+        <div style="margin: 25px 0; padding: 15px; border: 1px solid #000;">
+            <label style="display: flex; align-items: center; cursor: pointer; font-size: 15px;">
+                <input type="checkbox" id="acceptSecurityCheckbox" style="margin-right: 12px; width: 18px; height: 18px; accent-color: #000;">
+                <span>He leído, comprendo cabalmente y acepto las condiciones de seguridad, tiempo y evaluación.</span>
+            </label>
+        </div>
+
+        <div class="btn-container">
+            <button type="button" id="btnBackToRegister" class="btn">Volver / Corregir Datos</button>
+            <button type="button" id="btnStartExam" class="btn btn-large" disabled>Iniciar Examen Ahora</button>
+        </div>
+    </section>
+
+    <!-- PASO 3: Sala de Examen Activa -->
+    <section id="stepExamActive" class="step-section">
+        <!-- Barra de Estado Fija con Cronómetros -->
+        <div class="exam-status-bar">
+            <div class="student-info-badge">
+                Residente: <strong id="examStudentName">--</strong> | C.I: <strong id="examStudentCedula">--</strong>
+            </div>
+            
+            <!-- Cronómetros Duales -->
+            <div class="timers-container">
+                <div class="timer-box" title="Tiempo total del examen (45 minutos)">
+                    <span>Total:</span>
+                    <strong id="globalTimerDisplay">45:00</strong>
+                </div>
+                <div class="timer-box" id="questionTimerBox" title="Tiempo asignado a esta pregunta (1m 30s)">
+                    <span>Pregunta:</span>
+                    <strong id="questionTimerDisplay">01:30</strong>
+                </div>
+            </div>
+
+            <div class="progress-info">
+                Contestadas: <span id="answeredCount">0</span> / <span id="totalQuestionsCount">30</span>
+            </div>
+        </div>
+
+        <!-- Barra de Progreso del Tiempo de la Pregunta Actual -->
+        <div class="question-timer-progress-wrap" title="Progreso del tiempo de la pregunta activa">
+            <div class="question-timer-progress-bar" id="questionProgressBar"></div>
+        </div>
+
+        <!-- Navegador Rápido de Preguntas -->
+        <div class="questions-nav-grid" id="questionsNavGrid" style="margin-top: 15px;">
+            <!-- Botones 1 al 30 generados por JS -->
+        </div>
+
+        <!-- Contenedor de la Pregunta Activa -->
+        <div id="activeQuestionContainer">
+            <!-- Bloque de pregunta generado dinámicamente -->
+        </div>
+
+        <!-- Controles de Navegación entre Preguntas -->
+        <div class="question-nav-controls">
+            <button type="button" id="btnPrevQuestion" class="btn">« Pregunta Anterior</button>
+            <button type="button" id="btnNextQuestion" class="btn">Siguiente Pregunta »</button>
+            <button type="button" id="btnSubmitExam" class="btn" style="border-width: 2px;">Finalizar y Entregar Examen</button>
+        </div>
+    </section>
+
+    <!-- PASO 4: Pantalla de Desaprobación Automática / Sanción -->
+    <section id="stepDisqualified" class="step-section">
+        <div id="disqOfficialDocument" class="disqualification-card">
+            <div class="disqualification-title">EXAMEN ANULADO - DESCALIFICADO AUTOMÁTICAMENTE</div>
+            <div class="disqualification-score">CALIFICACIÓN: 01 / 10 PUNTOS</div>
+            <div class="disqualification-reason">
+                <strong>MOTIVO DE LA SANCIÓN:</strong> <span id="disqReasonText">Se detectó un intento de abandono de la pantalla del examen o apertura de otra aplicación. Por normativa de la cátedra de Ecosonografía Diagnóstica, la evaluación queda anulada y descalificada de forma inmediata.</span>
+            </div>
+
+            <table class="audit-table">
+                <tr>
+                    <th>Residente:</th>
+                    <td id="disqStudentName">--</td>
+                </tr>
+                <tr>
+                    <th>Cédula de Identidad:</th>
+                    <td id="disqStudentCedula">--</td>
+                </tr>
+                <tr>
+                    <th>Correo Electrónico:</th>
+                    <td id="disqStudentEmail">--</td>
+                </tr>
+                <tr>
+                    <th>Docente Responsable:</th>
+                    <td>Dra. Jhalnie D´Elias</td>
+                </tr>
+                <tr>
+                    <th>Fecha y Hora de la Infracción:</th>
+                    <td id="disqTimestamp">--</td>
+                </tr>
+                <tr>
+                    <th>Estado de Registro:</th>
+                    <td><strong>DESCALIFICADO POR INFRACCIÓN DE SEGURIDAD</strong></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="btn-container no-print" style="margin-top: 25px;">
+            <button type="button" id="btnDownloadDisqPdf" class="btn btn-large">Descargar Acta de Descalificación en PDF</button>
+        </div>
+
+        <!-- Panel exclusivo para reingreso autorizado por la docente -->
+        <div id="disqReentryBox" class="reentry-box no-print">
+            <h4>Reingreso Autorizado por la Docente</h4>
+            <p>La única forma de volver a ingresar para presentar el examen es mediante la clave de reingreso autorizada por la Dra. Jhalnie D´Elias:</p>
+            <div class="reentry-form-row">
+                <input type="text" id="disqReentryKeyInput" class="form-control reentry-input" placeholder="Clave de reingreso" autocomplete="off">
+                <button type="button" id="btnDisqReentryUnlock" class="btn">Habilitar Reingreso</button>
+            </div>
+            <div id="disqReentryError" class="error-box" style="display: none; margin-top: 12px; margin-bottom: 0;"></div>
+        </div>
+    </section>
+
+    <!-- PASO 5: Constancia de Calificación y Respuestas Incorrectas -->
+    <section id="stepResults" class="step-section">
+        <!-- Contenedor Oficial de la Constancia que se exporta al PDF -->
+        <div id="actaOfficialDocument" class="results-card">
+            <div class="acta-header">
+                <div class="institution-tag">Especialización en Ecosonografía Diagnóstica</div>
+                <div class="acta-title">CONSTANCIA DE CALIFICACIÓN DE EVALUACIÓN</div>
+                <div class="docente-tag">Tema: Ecosonografía Abdominal, Ocular, Cardíaca, Pediátrica y Pulmonar | Docente: Dra. Jhalnie D´Elias</div>
+            </div>
+
+            <!-- Ficha del Residente -->
+            <table class="audit-table" style="margin-top: 15px;">
+                <tr>
+                    <th>Residente Evaluado:</th>
+                    <td id="resStudentName">--</td>
+                </tr>
+                <tr>
+                    <th>Cédula de Identidad:</th>
+                    <td id="resStudentCedula">--</td>
+                </tr>
+                <tr>
+                    <th>Correo Electrónico:</th>
+                    <td id="resStudentEmail">--</td>
+                </tr>
+                <tr>
+                    <th>Fecha y Hora de Presentación:</th>
+                    <td id="resSubmitDate">--</td>
+                </tr>
+            </table>
+
+            <!-- Constancia y Calificación Final en Escala del 1 al 10 -->
+            <div class="summary-score-box">
+                <p id="resConstanciaStatement" class="constancia-statement">
+                    Por medio de la presente se hace constar que el(la) residente presentó la evaluación correspondiente y obtuvo la calificación definitiva indicada a continuación:
+                </p>
+                <div class="final-grade" id="resFinalScore">0.0 / 10 PUNTOS</div>
+                <div style="font-size: 15.5px; margin: 4px 0;" id="resPercentage">0 de 30 respuestas correctas (0% de aciertos)</div>
+                <div class="final-status" id="resFinalStatus">APROBADO</div>
+            </div>
+
+            <!-- Desglose Únicamente de Respuestas Incorrectas -->
+            <div class="breakdown-section">
+                <h3>Respuestas en las que se equivocó</h3>
+                <div id="resultsBreakdownContainer">
+                    <!-- Detalle de errores generado por JS -->
+                </div>
+            </div>
+
+            <!-- Firmas Académicas -->
+            <div class="signatures-container">
+                <div class="signature-box">
+                    <div class="signature-line"></div>
+                    <div class="signature-name">Dra. Jhalnie D´Elias</div>
+                    <div class="signature-title">Docente Evaluadora<br>Ecosonografía Diagnóstica</div>
+                </div>
+                <div class="signature-box">
+                    <div class="signature-line"></div>
+                    <div class="signature-name" id="sigStudentName">Firma del Residente</div>
+                    <div class="signature-title">Residente Evaluado<br>C.I: <span id="sigStudentCedula">--</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botón de Descarga Directa en PDF -->
+        <div class="btn-container no-print" style="margin-top: 25px;">
+            <button type="button" id="btnDownloadPdf" class="btn btn-large">Descargar Constancia en PDF</button>
+        </div>
+
+        <!-- Panel opcional de reingreso autorizado por la docente -->
+        <div id="resReentryBox" class="reentry-box no-print">
+            <h4>¿Autorización de Nueva Oportunidad?</h4>
+            <p>Si la docente le autorizó presentar nuevamente el examen, introduzca la clave de reingreso correspondiente:</p>
+            <div class="reentry-form-row">
+                <input type="text" id="resReentryKeyInput" class="form-control reentry-input" placeholder="Clave de reingreso" autocomplete="off">
+                <button type="button" id="btnResReentryUnlock" class="btn">Habilitar Reingreso</button>
+            </div>
+            <div id="resReentryError" class="error-box" style="display: none; margin-top: 12px; margin-bottom: 0;"></div>
+        </div>
+    </section>
+
+    <!-- Pie de página general (completamente limpio para estudiantes) -->
+    <footer class="academic-footer">
+        <div>Especialización en Ecosonografía Diagnóstica &bull; Sistema Oficial de Evaluación en Línea</div>
+        <div>Docente Responsable: Dra. Jhalnie D´Elias</div>
+    </footer>
+</div>
+
+<!-- MODAL: Confirmación de Entrega -->
+<div class="modal-overlay" id="submitConfirmModal">
+    <div class="modal-content">
+        <div class="modal-title">Confirmación de Entrega</div>
+        <div class="modal-body">
+            <p>¿Está completamente seguro de que desea enviar y finalizar su examen?</p>
+            <p style="margin-top: 10px;">
+                Preguntas contestadas: <strong id="modalAnsweredCount">0</strong> de <strong id="modalTotalCount">30</strong>.
+            </p>
+            <p id="modalUnansweredWarning" style="margin-top: 10px; font-style: italic; font-weight: bold;"></p>
+            <p style="margin-top: 10px; font-size: 13px;">Una vez entregado, se emitirá su constancia de calificación en escala del 1 al 10 y no podrá modificar sus respuestas.</p>
+        </div>
+        <div class="btn-container">
+            <button type="button" class="btn" id="btnCancelSubmit">Continuar Examen</button>
+            <button type="button" class="btn" id="btnConfirmSubmit">Sí, Entregar Ahora</button>
+        </div>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="questions.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
